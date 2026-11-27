@@ -8,7 +8,14 @@ from supabase_auth.types import User
 
 from app.database.supabase import get_anon_client, get_service_role_client
 
+
+
+
+
 security = HTTPBearer()
+
+
+
 
 
 async def get_current_user(
